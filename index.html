@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Memory Game</h1>
+            <p class="subtitle">Match the pairs!</p>
+        </header>
+
+        <div class="controls">
+            <div class="theme-selector">
+                <label for="theme">Theme:</label>
+                <select id="theme">
+                    <option value="animals">Animals 🐶</option>
+                    <option value="fruits">Fruits 🍎</option>
+                    <option value="emojis">Emojis 😀</option>
+                </select>
+            </div>
+            <div class="grid-selector">
+                <label for="gridSize">Grid:</label>
+                <select id="gridSize">
+                    <option value="4">4x4</option>
+                    <option value="6">6x6</option>
+                </select>
+            </div>
+            <button id="newGameBtn" class="btn-primary">New Game</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">⏱️ Time</span>
+                <span id="timer" class="stat-value">00:00</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">🎯 Moves</span>
+                <span id="moves" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">⭐ Best</span>
+                <span id="bestScore" class="stat-value">-</span>
+            </div>
+        </div>
+
+        <div id="gameBoard" class="game-board"></div>
+
+        <div id="winModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>🎉 Congratulations!</h2>
+                <p>You found all pairs!</p>
+                <div class="final-stats">
+                    <p>Time: <span id="finalTime">00:00</span></p>
+                    <p>Moves: <span id="finalMoves">0</span></p>
+                </div>
+                <button id="playAgainBtn" class="btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
